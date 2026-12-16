@@ -1,3 +1,4 @@
+// build:1797459161348
 'use strict';
 var Telegraf=require('telegraf').Telegraf;
 var express=require('express');
